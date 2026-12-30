@@ -2,125 +2,95 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#10172a">
-  <meta name="description" content="MO ACADEMY : développez vos compétences avec nos formations pratiques en ligne.">
-  <title>MO ACADEMY | Formez-vous aujourd'hui</title>
-  <style>
-    *{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth}
-    body{font-family:Arial,sans-serif;background:#f5f7fc;color:#172033;line-height:1.6}
-    header{background:#10172a;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
-    .logo{font-size:25px;font-weight:900;color:#f6b928}
-    nav a{color:white;text-decoration:none;margin-left:15px;font-size:14px}
-    .hero{padding:75px 7%;background:linear-gradient(135deg,#10172a,#203b68);color:white;text-align:center}
-    .hero h1{font-size:clamp(32px,6vw,55px);line-height:1.15;margin-bottom:18px}
-    .hero h1 span{color:#f6b928}
-    .hero p{max-width:650px;margin:0 auto 25px;color:#e0e6f2}
-    .btn{display:inline-block;background:#f6b928;color:#10172a;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:bold}
-    section{padding:55px 7%}
-    .section-title{text-align:center;font-size:30px;margin-bottom:12px}
-    .intro{text-align:center;color:#687386;margin-bottom:32px}
-    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-    .card{background:white;border-radius:14px;padding:25px;box-shadow:0 5px 22px #17203312;border:1px solid #e9edf5}
-    .emoji{font-size:35px;margin-bottom:12px}
-    .card h3{font-size:19px;margin-bottom:10px}
-    .card p{color:#687386;font-size:14px;min-height:65px}
-    .price{font-size:23px;font-weight:900;color:#173b72;margin:18px 0}
-    .card .btn{width:100%;text-align:center;background:#173b72;color:white}
-    .about{background:#eaf0fa;text-align:center}
-    .about p{max-width:700px;margin:12px auto;color:#536078}
-    .advantages{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-top:25px}
-    .advantages span{background:white;padding:12px 17px;border-radius:8px;font-weight:bold}
-    .contact{text-align:center}
-    .contact p{margin:12px 0 22px;color:#687386}
-    footer{background:#10172a;color:#cbd3e2;text-align:center;padding:25px;font-size:13px}
-    @media(max-width:600px){header{justify-content:center;text-align:center}nav a{margin:0 7px}.hero{padding:60px 6%}section{padding:45px 6%}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MO ACADEMY | Formations en ligne</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f6fa;color:#172033}
+header{background:#101b35;color:white;padding:25px 16px;text-align:center}
+header h1{color:#e9b949;font-size:30px}
+header p{margin-top:8px}
+.hero{background:#17294d;color:white;text-align:center;padding:45px 18px}
+.hero h2{font-size:27px;margin-bottom:12px}
+.hero p{line-height:1.6}
+.container{max-width:1000px;margin:auto;padding:25px 15px}
+h2.section{text-align:center;margin:10px 0 25px;color:#17294d}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:white;border-radius:12px;padding:22px;box-shadow:0 3px 12px #00000012}
+.card h3{color:#17294d;margin-bottom:12px}
+.price{color:#b17b13;font-size:21px;font-weight:bold;margin:14px 0}
+a.btn{display:block;background:#17294d;color:white;text-align:center;padding:12px;border-radius:7px;text-decoration:none;font-weight:bold}
+a.btn:hover{background:#b17b13}
+.about{background:white;border-radius:12px;padding:22px;margin-top:28px;line-height:1.7}
+footer{background:#101b35;color:white;text-align:center;padding:22px;margin-top:30px}
+</style>
 </head>
 <body>
-  <header>
-    <div class="logo">MO ACADEMY</div>
-    <nav>
-      <a href="#accueil">Accueil</a>
-      <a href="#formations">Formations</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero" id="accueil">
-      <h1>Apprenez aujourd'hui.<br><span>Construisez demain.</span></h1>
-      <p>Bienvenue chez MO ACADEMY. Développez vos compétences numériques et professionnelles grâce à nos formations en ligne.</p>
-      <a class="btn" href="#formations">Découvrir les formations</a>
-    </section>
+<header>
+<h1>MO ACADEMY</h1>
+<p>Apprends aujourd'hui, réussis demain.</p>
+</header>
 
-    <section id="formations">
-      <h2 class="section-title">Nos formations</h2>
-      <p class="intro">Choisissez la formation qui correspond à vos objectifs.</p>
-      <div class="cards">
-        <article class="card">
-          <div class="emoji">🤖</div>
-          <h3>Intelligence artificielle</h3>
-          <p>Découvrez les outils d'intelligence artificielle et apprenez à les utiliser dans vos activités.</p>
-          <div class="price">5 000 FCFA</div>
-          <a class="btn" href="https://wa.me/237687828234?text=Bonjour%20MO%20ACADEMY%2C%20je%20souhaite%20m%27inscrire%20%C3%A0%20la%20formation%20Intelligence%20artificielle.">Commander</a>
-        </article>
+<section class="hero">
+<h2>Développe tes compétences avec MO ACADEMY</h2>
+<p>Des formations pratiques en PDF pour apprendre à ton rythme,<br>
+où que tu sois.</p>
+</section>
 
-        <article class="card">
-          <div class="emoji">🤖</div>
-          <h3>Création de bots Telegram</h3>
-          <p>Initiez-vous à la création et à la configuration de bots Telegram.</p>
-          <div class="price">5 000 FCFA</div>
-          <a class="btn" href="https://wa.me/237687828234?text=Bonjour%2C%20je%20souhaite%20la%20formation%20Cr%C3%A9ation%20de%20bots%20Telegram.">Commander</a>
-        </article>
+<main class="container">
+<h2 class="section">Nos formations</h2>
 
-        <article class="card">
-          <div class="emoji">📄</div>
-          <h3>CV professionnel</h3>
-          <p>Apprenez à présenter votre parcours et vos compétences dans un CV soigné.</p>
-          <div class="price">2 000 FCFA</div>
-          <a class="btn" href="https://wa.me/237687828234?text=Bonjour%2C%20je%20souhaite%20la%20formation%20CV%20professionnel.">Commander</a>
-        </article>
+<div class="grid">
 
-        <article class="card">
-          <div class="emoji">🛒</div>
-          <h3>Dropshipping et e-commerce</h3>
-          <p>Découvrez les bases de la vente en ligne et du commerce électronique.</p>
-          <div class="price">5 000 FCFA</div>
-          <a class="btn" href="https://wa.me/237687828234?text=Bonjour%2C%20je%20souhaite%20la%20formation%20Dropshipping%20et%20e-commerce.">Commander</a>
-        </article>
+<div class="card">
+<h3>🤖 Intelligence artificielle</h3>
+<p>Apprends à utiliser les outils d'intelligence artificielle.</p>
+<div class="price">5 000 FCFA</div>
+<a class="btn" href="https://wa.me/237687828234?text=Bonjour%20MO%20ACADEMY%2C%20je%20veux%20la%20formation%20en%20intelligence%20artificielle.">Commander</a>
+</div>
 
-        <article class="card">
-          <div class="emoji">💻</div>
-          <h3>Bureautique</h3>
-          <p>Initiez-vous aux outils bureautiques utiles pour les études et le travail.</p>
-          <div class="price">5 000 FCFA</div>
-          <a class="btn" href="https://wa.me/237687828234?text=Bonjour%2C%20je%20souhaite%20la%20formation%20Bureautique.">Commander</a>
-        </article>
-      </div>
-    </section>
+<div class="card">
+<h3>📱 Création de bots Telegram</h3>
+<p>Découvre comment créer et gérer tes propres bots.</p>
+<div class="price">5 000 FCFA</div>
+<a class="btn" href="https://wa.me/237687828234?text=Bonjour%2C%20je%20veux%20la%20formation%20Bots%20Telegram.">Commander</a>
+</div>
 
-    <section class="about">
-      <h2 class="section-title">Pourquoi choisir MO ACADEMY ?</h2>
-      <p>Notre objectif est de rendre l'apprentissage accessible et de vous aider à développer des compétences utiles dans le monde numérique et professionnel.</p>
-      <div class="advantages">
-        <span>📚 Formations pratiques</span>
-        <span>📱 Contact facile</span>
-        <span>🎯 Apprentissage accessible</span>
-      </div>
-    </section>
+<div class="card">
+<h3>📄 CV professionnel</h3>
+<p>Apprends à réaliser un CV clair et professionnel.</p>
+<div class="price">2 000 FCFA</div>
+<a class="btn" href="https://wa.me/237687828234?text=Bonjour%2C%20je%20veux%20la%20formation%20CV%20professionnel.">Commander</a>
+</div>
 
-    <section class="contact" id="contact">
-      <h2 class="section-title">Besoin d'informations ?</h2>
-      <p>Contactez notre équipe sur WhatsApp pour obtenir des renseignements ou commander une formation.</p>
-      <a class="btn" href="https://wa.me/237687828234?text=Bonjour%20MO%20ACADEMY%2C%20je%20voudrais%20plus%20d%27informations.">Nous contacter sur WhatsApp</a>
-    </section>
-  </main>
+<div class="card">
+<h3>🛒 Dropshipping et e-commerce</h3>
+<p>Découvre les bases de la vente en ligne.</p>
+<div class="price">5 000 FCFA</div>
+<a class="btn" href="https://wa.me/237687828234?text=Bonjour%2C%20je%20veux%20la%20formation%20Dropshipping.">Commander</a>
+</div>
 
-  <footer>
-    © 2026 MO ACADEMY — Tous droits réservés.
-  </footer>
+<div class="card">
+<h3>💻 Bureautique</h3>
+<p>Maîtrise les outils essentiels de la bureautique.</p>
+<div class="price">5 000 FCFA</div>
+<a class="btn" href="https://wa.me/237687828234?text=Bonjour%2C%20je%20veux%20la%20formation%20Bureautique.">Commander</a>
+</div>
+
+</div>
+
+<section class="about">
+<h2>À propos de MO ACADEMY</h2>
+<p>MO ACADEMY propose des formations pratiques et accessibles pour développer tes compétences numériques et professionnelles. Chaque formation est disponible en PDF.</p>
+</section>
+</main>
+
+<footer>
+<p>© 2026 MO ACADEMY — Tous droits réservés.</p>
+<p>Contact WhatsApp : +237 687 828 234</p>
+</footer>
+
 </body>
 </html>
